@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://dt1fry7btapse"]
+
+[ext_resource type="Texture2D" uid="uid://bh7v4ijm5854v" path="res://Images/snake-graphics.png" id="1_3q74l"]
+[ext_resource type="Script" uid="uid://cmq5tdl73r7g6" path="res://Scenes/segmento.gd" id="1_vjv3k"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kkfvo"]
+atlas = ExtResource("1_3q74l")
+
+[node name="Segmento" type="Node2D"]
+z_index = 5
+script = ExtResource("1_vjv3k")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = 5
+scale = Vector2(0.25, 0.25)
+texture = SubResource("AtlasTexture_kkfvo")
+region_enabled = true
+region_rect = Rect2(65, 0, 64, 64)
